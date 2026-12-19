@@ -1,17 +1,14 @@
-# rautrex_test
+# Rautrex
 
-A new Flutter project.
+Rautrex is an Android personal finance tracker that records UPI and card transactions automatically from payment-app notifications and bank SMS, with no manual entry. Everything is processed on-device. It includes a consent flow, a full "delete all my data" wipe, and gap detection for missed payments.
 
-## Getting Started
+<img src="docs/screens/home.png" width="220"> <img src="docs/screens/transactions.png" width="220"> <img src="docs/screens/coverage.png" width="220"> <img src="docs/screens/privacy.png" width="220">
 
-This project is a starting point for a Flutter application.
+## Tech stack
+Flutter/Dart, Kotlin (native SMS and notification capture), SQLite, Gradle.
 
-A few resources to get you started if this is your first Flutter project:
+## Quality
+299 automated tests (Flutter unit and widget tests), `flutter analyze` clean.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Download
+Latest APK: see [Releases](../../releases).
